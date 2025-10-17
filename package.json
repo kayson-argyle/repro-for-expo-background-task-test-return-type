@@ -1,0 +1,20 @@
+{
+  "name": "blank-expo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios --device --no-bundler",
+    "web": "expo run:android --no-bundler",
+    "prebuild": "expo prebuild"
+  },
+  "dependencies": {
+    "expo": "~54.0.13",
+    "expo-background-task": "~1.0.8",
+    "expo-task-manager": "~14.0.7",
+    "react": "19.1.0",
+    "react-native": "0.81.4"
+  },
+  "private": true
+}
